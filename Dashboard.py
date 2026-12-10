@@ -9,7 +9,6 @@ from sklearn.metrics import mean_squared_error
 import plotly.graph_objects as go
 from groq import Groq
 import streamlit.components.v1 as components
-
 # ---------------- SESSION STATE ----------------
 if "balance" not in st.session_state:
     st.session_state.balance = 10000.0
